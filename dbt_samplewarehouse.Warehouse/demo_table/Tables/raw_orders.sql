@@ -1,0 +1,7 @@
+CREATE TABLE [demo_table].[raw_orders] (
+
+	[id] int NULL, 
+	[user_id] int NULL, 
+	[order_date] date NULL, 
+	[status] varchar(16) NULL
+);
